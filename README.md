@@ -15,3 +15,5 @@ momentum fades or the regime flips. In choppy or adverse regimes the
 strategy stays mostly flat, preserving capital over forcing trades —
 prioritising drawdown control and a small number of high-quality,
 timed entries over trade count.
+
+Bounty: https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750
